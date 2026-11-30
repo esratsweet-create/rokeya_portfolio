@@ -1,0 +1,49 @@
+Nav bar setion problem 
+nav bar tag -->
+    fixed-top 
+    shadow-sm
+button tag -->
+    navbar-toggoler --> jantam vule gesi
+    data-bs-toggle="collapse" 
+    data-bs-target="#mainMenu"
+    aria-controls="mainMenu"
+    aria-expanded="false" 
+    aria-label="Toggle Navigation"
+
+
+Hero section Problem 
+
+left site: text -->
+    order-2 
+    order-lg-1
+
+img section -->
+    object-fit: cover;
+
+Skill section -->
+
+    d-flex, justify-content-between
+    progress, progress-bar
+
+
+Services section -->
+    bi bi-phone icone gula asi ni 
+
+
+Project section -->
+    overflow: hidden;
+
+    img section -->
+        object-fit: cover;
+    
+
+    small label tag e -->
+        display: inline-block;
+    
+
+Education section -->
+    border-radius: 0 15px 15px 0; bojhi ni er kaj
+
+.edu-item p:last-child {
+  margin-bottom: 0;
+}       eta keno?

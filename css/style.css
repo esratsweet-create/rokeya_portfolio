@@ -1,0 +1,472 @@
+/* =========================================================
+   1. COLORS AND FONTS (change these to customize the site)
+   ========================================================= */
+
+:root{
+    --green: #1f8a5b; /* main green color */
+    --green-dark: #146c45; /* darker green for hover */
+    --green-light: #e8f5ee; /* very light green for background*/
+    --text: #1e2b26; /* main text color*/
+    --text-light: #5f6f68; /* grey text*/
+    --white: #ffffff;
+}
+
+/* =========================================================
+   2. BASIC PAGE STYLES
+   ========================================================= */
+
+html{
+    scroll-behavior: smooth;  /*smooth scrolling when clicking menu links*/ 
+    scroll-padding-top: 70px; /* leaves space for the fixed navber */ 
+}
+
+body{
+    /* font-family: "DM Sans", sans-serif; */
+    color: var(--text);
+    line-height: 30px;
+}
+
+h1, h2, h3, h4 {
+    /* font-family: "Outfit",sans-serif; */
+    font-weight: 700;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* =========================================================
+   3. BUTTONS
+   ========================================================= */
+
+.btn-green{
+    background-color: var(--green);
+    color: var(--white);
+    border: 2px solid var(--green);
+    padding: 10px 26px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+
+.btn-green:hover{
+    background-color: var(--green-dark);
+    border-color: var(--green-dark);
+    color: var(--white);
+}
+
+.btn-outline-green{
+    background-color: transparent;
+    color: var(--green);
+    border: 2px solid var(--green);
+    padding: 10px 26px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.btn-outline-green:hover{
+    background-color: var(--green);
+    color: var(--white);
+}
+
+/* Smaller buttons inside project cards  */
+
+.btn-sm{
+    padding: 6px 16px;
+}
+
+/* =========================================================
+   4. NAVBAR
+   ========================================================= */
+
+.logo{
+    /* font-family:"Outfit", sans-serif; */
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--text);
+}
+
+.logo span{
+    color: var(--green);
+}
+
+.navbar .nav-link{
+    color: var(--text);
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+.navbar .nav-link:hover{
+    color: var(--green);
+}
+
+
+/* =========================================================
+   5. HERO SECTION
+   ========================================================= */
+
+.hero{
+    background-color: var(--green-light);
+    padding: 140px 0 80px;
+}
+
+.hero-hello{
+    color: var(--green);
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+ 
+.hero-name {
+    font-size: 56px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.hero-title {
+    font-size: 26px;
+    color: var(--green);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-text{
+    color: var(--text-light);
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.profile-img{
+    width: 380px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid var(--white);
+    box-shadow: 0 10px 30px rgba(31, 138, 91, 0.25);
+}
+
+
+/* =========================================================
+   6. COMMON SECTION STYLES (used by every section)
+   ========================================================= */
+
+
+.section{
+    padding: 90px 0 !important;
+}
+
+.section-light{
+    background-color: var(--green-light);
+}
+
+.section-title{
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+.section-title span{
+    color: var(--green);
+}
+
+.section-subtitle{
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 50px;
+}
+
+
+/* =========================================================
+   7. ABOUT SECTION
+   ========================================================= */
+
+.about-heading{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.info-box{
+    background-color: var(--green-light);
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.info-box h4{
+    color: var(--green);
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+.info-box p{
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   8. SKILLS SECTION
+   ========================================================= */
+
+.skill{
+    margin-bottom: 30px;
+}
+
+.skill-name{
+    font-weight: 700;
+}
+
+.skill-percent{
+    color: var(--green);
+    font-weight: 700;
+}
+
+.progress{
+    height: 12px;
+    border-radius: 50px;
+    background-color: var(--white);
+    margin-top: 8px;
+}
+
+.progress-bar{
+    background-color: var(--green);
+    border-radius: 50px;
+}
+
+/* =========================================================
+   9. SERVICES SECTION
+   ========================================================= */
+
+.service-card{
+    background-color: var(--white);
+    border: 2px solid var(--green-light);
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    height: 100%;
+}
+
+.service-card:hover{
+    border-color: var(--green);
+    box-shadow: 0 10px 25px rgba(31, 138, 91, 0.15);
+}
+
+.service-icon{
+    font-size: 40px;
+    color: var(--green);
+}
+
+.service-card h3{
+    font-size: 22px;
+    margin: 15px 0 10px;
+}
+
+.service-card p{
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   10. PROJECTS SECTION
+   ========================================================= */
+
+.project-card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden; /* Keeps the image inside the corners*/
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.project-card:hover{
+    box-shadow: 0 10px 30px rgba(31, 138, 91, 0.2);
+}
+
+.project-card img{
+    height: 210px;
+    object-fit: cover;
+}
+
+.project-card .card-title{
+    font-size: 22px;
+}
+
+.project-card .card-text{
+    color: var(--text-light);
+}
+
+.project-card .card-footer{
+    background-color: var(--white);
+    border-top: none;
+    padding: 0 16px 20px;
+}
+
+/* Small labels like "HTML", "CSS"  */
+
+.tag{
+    display: inline-block;
+    background-color: var(--green-light);
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 50px;
+    margin-right: 5px;
+}
+
+/* =========================================================
+   11. EDUCATION SECTION
+   ========================================================= */
+
+.edu-item{
+    /* border-left: 4px solid var(--green); */
+    /* background-color: var(--green-light); */
+    border-radius: 0 15px 15px 0;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+.edu-year{
+    display: inline-block;
+    background-color: var(--green);
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 50px;
+    margin-bottom: 10px;
+}
+
+.edu-item h3{
+    font-size: 22px;
+    margin-bottom: 3px;
+}
+
+.edu-item .edu-place{
+    color: var(--green);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.edu-item p:last-child{
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   12. CONTACT SECTION
+   ========================================================= */
+
+.contact-info{
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 35px;
+    height: 100%;
+}
+
+.contact-info p{
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.contact-info i{
+    color: var(--green);
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.contact-form{
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.form-label{
+    font-weight: 500;
+}
+
+.form-control{
+    border-radius: 10px;
+    padding: 12px 15px;
+}
+
+/* Green outline when you click inside an input */
+
+.form-control:focus{
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(31, 138, 91, 0.15);
+}
+
+/* =========================================================
+   13. FOOTER
+   ========================================================= */
+
+.footer{
+    background-color: var(--green-dark);
+    color: var(--white);
+    padding: 40px 0;
+}
+
+.social-links a{
+    display: inline-block;
+    width: 42px;
+    height: 42px;
+    line-height: 42px;
+    border-radius: 50%;
+    background-color: var(--white);
+    color: var(--green-dark);
+    font-size: 18px;
+    margin: 0 5px;
+}
+
+.social-links a:hover{
+    background-color: var(--green);
+}
+
+/* =========================================================
+   14. RESPONSIVE STYLES (for tablets and phones)
+   ========================================================= */
+
+/* Tablets and smaller (below 992px) */
+@media (max-width: 991px) {
+  .navbar .nav-link {
+    margin-left: 0;
+  }
+
+  .hero {
+    padding: 110px 0 60px;
+  }
+
+  .hero-name {
+    font-size: 44px;
+  }
+
+  .profile-img {
+    width: 280px;
+    height: 280px;
+  }
+}
+
+/* Phones (below 576px) */
+@media (max-width: 575px) {
+  .hero-name {
+    font-size: 36px;
+  }
+
+  .hero-title {
+    font-size: 20px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 32px;
+  }
+
+  .profile-img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .contact-info,
+  .contact-form {
+    padding: 25px;
+  }
+}
